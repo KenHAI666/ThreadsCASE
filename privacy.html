@@ -12,7 +12,7 @@
   <header class="top"><div class="wrap"><a href="index.html">← 回到脆文雷達</a></div></header>
   <main class="wrap paper">
     <h1>隱私政策</h1>
-    <p class="muted">生效日期：2026 年 9 月 13 日｜適用版本：v1.1.0 及後續版本</p>
+    <p class="muted">生效日期：2026 年 12 月 23 日｜適用版本：v1.1.0 及後續版本</p>
     <p>脆文雷達以「資料留在使用者的 Chrome」為核心原則。本政策說明擴充功能處理哪些資料、用途、儲存位置與使用者的控制方式。</p>
 
     <h2>1. 處理的資料</h2>
@@ -30,14 +30,14 @@
     </ul>
 
     <h2>3. 本機與雲端邊界</h2>
-    <p>Threads 貼文、分析與貓咪小卡資料儲存於擴充功能來源下的 IndexedDB 或 <code>chrome.storage.local</code>，不傳送至營運者伺服器。營運後台只儲存會員身分、方案與基本登入紀錄，看不到 Threads 內容、Cookie、密碼或回覆規則。</p>
+    <p>Threads 貼文、分析與貓咪小卡資料儲存於擴充功能來源下的 IndexedDB 或 <code>chrome.storage.local</code>，不傳送至營運者伺服器。營運後台只儲存會員身分、方案、登入紀錄、文章的去識別代碼（由文章編號或網址換算的雜湊值，用來避免重複計算額度）與篇數，看不到 Threads 內容、Cookie、密碼或回覆規則。</p>
     <p>本服務不要求 Google Drive 或 Google Sheets 權限，不使用 AI API，不出售 Threads 或會員資料，不用於個人化廣告。</p>
 
     <h2>4. 對外網路連線</h2>
     <ul>
       <li><code>threads.com</code> 與 <code>threads.net</code>：在使用者登入後讀取自己的 Threads 個人頁面，整理可見的公開文案；V1 不執行留言監控或回覆操作。</li>
       <li>Google Identity 與 UserInfo：完成 Google 登入與 Email 身分驗證。</li>
-      <li>脆文雷達營運後台 GAS：傳送 Google 存取憑證與擴充版本，用於驗證身分及方案；不傳送 Threads 文案、留言或回覆內容。</li>
+      <li>脆文雷達營運後台 GAS：傳送 Google 存取憑證、擴充版本、文章去識別代碼與篇數，用於驗證身分、方案及額度；不傳送 Threads 文案、留言或回覆內容。</li>
     </ul>
 
     <h2>5. 權限用途</h2>
